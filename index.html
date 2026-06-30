@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LucyOS • Birthday Edition 💕</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  
+  <div id="hearts"></div>
+
+<!-- Boot Screen -->
+
+<div id="boot-screen">
+
+    <div class="boot-content">
+
+        <div class="boot-logo">💕</div>
+
+        <h1>LucyOS v2.1</h1>
+
+        <p>Birthday Edition</p>
+
+        <span class="boot-credit">
+            Made with ❤️ by Your Baby
+        </span>
+
+        <div class="boot-start">
+            Tap anywhere to boot...
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Main Application -->
+
+<div id="app" class="hidden">
+
+    <!-- Title Bar -->
+
+    <header class="titlebar">
+
+        <div class="window-buttons">
+
+            <span class="red"></span>
+            <span class="yellow"></span>
+            <span class="green"></span>
+
+        </div>
+
+        <div class="window-title">
+
+            Lucy's Birthday
+
+        </div>
+
+    </header>
+
+    <!-- Workspace -->
+
+ <section class="workspace" id="workspace">
+
+
+        <!-- Editor -->
+
+<main class="editor">
+
+    <div class="tab" id="file-tab">
+        birthday.js
+    </div>
+
+    <div class="editor-body">
+
+<div class="typing-container">
+    <pre id="typing"></pre>
+    <span id="cursor">█</span>
+</div>
+
+    </div>
+
+</main>
+
+    </section>
+
+    <!-- Terminal -->
+
+    <section class="terminal">
+
+        <div class="terminal-header">
+
+            TERMINAL
+
+        </div>
+
+<pre id="terminal"></pre>
+
+    </section>
+
+    <!-- Status Bar -->
+
+<footer class="status-bar">
+    LucyOS v2.1 • JavaScript • UTF-8 • Love Language ❤️
+</footer>
+
+</div> <!-- CLOSES #app -->
+
+<div id="finalScreen" class="hidden">
+    <h1>Happy Birthday</h1>
+
+    <p class="name">TooBaby ❤️</p>
+
+    <div class="divider"></div>
+
+    <p class="message">
+        Every line of code...<br><br>
+
+        Every animation...<br><br>
+
+        Every heartbeat...<br><br>
+
+        was written just for you.
+    </p>
+
+    <div class="divider"></div>
+
+    <span>
+        Forever Yours,<br>
+        Your Baby 💗
+    </span>
+
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="Trettygirlsummer_08.aac" type="audio/aac">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
